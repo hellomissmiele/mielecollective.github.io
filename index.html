@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Miele Collective | Imagined · Designed · Collected</title>
+  <meta name="description" content="Miele Collective — imagined, designed, collected. Logos, brand visuals, and content-ready assets." />
+
+  <style>
+    :root{
+      --paper:#FEFEFE;
+      --ink:#181818;
+      --char:#626363;
+      --mist:#A3A3A3;
+
+      --pink:#FE45CB;
+      --blush:#E4CDDD;
+
+      --periwinkle:#7A7FF2;
+      --lavender:#B8A7FF;
+      --sky:#7EC8FF;
+
+      --radius:18px;
+      --shadow: 0 12px 30px rgba(0,0,0,.08);
+      --max: 1020px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink);
+      background: radial-gradient(900px 420px at 15% 10%, rgba(254,69,203,.12), transparent 55%),
+                  radial-gradient(800px 420px at 85% 0%, rgba(122,127,242,.12), transparent 55%),
+                  var(--paper);
+      line-height:1.4;
+    }
+
+    a{color:inherit}
+    .wrap{max-width:var(--max); margin:0 auto; padding:26px 18px 60px}
+
+    /* Top nav */
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 10px; gap:14px;
+    }
+    .brand{
+      display:flex; flex-direction:column; line-height:1.05;
+    }
+    .brand strong{letter-spacing:.2px}
+    .brand span{font-size:13px; color:var(--char)}
+    .nav a{
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius:999px;
+      color:var(--char);
+    }
+    .nav a:hover{background:rgba(0,0,0,.04); color:var(--ink)}
+    .navlinks{display:flex; flex-wrap:wrap; gap:6px}
+
+    /* Hero */
+    .hero{
+      margin-top:10px;
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    .card{
+      background: rgba(255,255,255,.78);
+      border:1px solid rgba(0,0,0,.06);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:24px;
+      backdrop-filter: blur(8px);
+    }
+    .kicker{
+      display:inline-flex; gap:10px; align-items:center;
+      font-size:13px; color:var(--char);
+      padding:8px 12px; border-radius:999px;
+      background: linear-gradient(90deg, rgba(254,69,203,.14), rgba(122,127,242,.12));
+      border:1px solid rgba(0,0,0,.05);
+    }
+    h1{margin:14px 0 10px; font-size:40px; letter-spacing:-.6px}
+    .sub{color:var(--char); font-size:16px; max-width:55ch}
+    .cta{
+      margin-top:18px;
+      display:flex; gap:10px; flex-wrap:wrap;
+    }
+    .btn{
+      border:0;
+      padding:12px 14px;
+      border-radius:999px;
+      cursor:pointer;
+      font-weight:600;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+    }
+    .btn.primary{
+      color:white;
+      background: linear-gradient(90deg, var(--pink), var(--periwinkle));
+      box-shadow: 0 10px 24px rgba(254,69,203,.20);
+    }
+    .btn.ghost{
+      color:var(--ink);
+      background: rgba(0,0,0,.03);
+      border:1px solid rgba(0,0,0,.08);
+    }
+
+    /* Right hero mini */
+    .mini h3{margin:0 0 10px; font-size:16px}
+    .pill{
+      display:inline-block;
+      padding:8px 10px;
+      border-radius:999px;
+      margin:6px 6px 0 0;
+      font-size:13px;
+      color:var(--ink);
+      background: rgba(254,69,203,.10);
+      border:1px solid rgba(0,0,0,.06);
+    }
+    .pill.alt{background: rgba(122,127,242,.10)}
+    .pill.sky{background: rgba(126,200,255,.12)}
+
+    /* Sections */
+    section{margin-top:18px}
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:14px;
+    }
+    .service h3{margin:0 0 8px; font-size:16px}
+    .service p{margin:0; color:var(--char); font-size:14px}
+    .tag{
+      font-size:12px; color:var(--char);
+      margin-top:10px;
+      display:inline-flex;
+      padding:6px 10px;
+      border-radius:999px;
+      background: rgba(0,0,0,.03);
+      border:1px solid rgba(0,0,0,.06);
+    }
+
+    /* Portfolio */
+    .portfolio{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    .ph{
+      height:180px;
+      border-radius:var(--radius);
+      background:
+        radial-gradient(320px 120px at 20% 20%, rgba(254,69,203,.25), transparent 55%),
+        radial-gradient(320px 120px at 80% 15%, rgba(122,127,242,.25), transparent 55%),
+        rgba(0,0,0,.03);
+      border:1px solid rgba(0,0,0,.06);
+      display:flex; align-items:flex-end; padding:14px;
+      color:var(--char);
+      font-size:13px;
+    }
+
+    /* Contact */
+    .contactgrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+      align-items:start;
+    }
+    .line{color:var(--char); margin:10px 0}
+    .small{color:var(--mist); font-size:12px; margin-top:8px}
+
+    footer{
+      margin-top:26px;
+      color:var(--mist);
+      font-size:12px;
+      text-align:center;
+    }
+
+    @media (max-width: 900px){
+      h1{font-size:34px}
+      .hero{grid-template-columns:1fr}
+      .grid3{grid-template-columns:1fr}
+      .portfolio{grid-template-columns:1fr}
+      .contactgrid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <strong>Miele Collective</strong>
+        <span>Imagined · Designed · Collected</span>
+      </div>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="card">
+        <div class="kicker">✨ Clean + whimsical design for creators, small businesses, and personal brands</div>
+        <h1>Make your brand feel like <span style="color:var(--pink)">you</span>.</h1>
+        <p class="sub">
+          I create logos, brand visuals, and content-ready assets that look polished, cozy, and memorable—
+          without losing your personality.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Let’s work together</a>
+          <a class="btn ghost" href="#work">See samples</a>
+        </div>
+      </div>
+
+      <div class="card mini">
+        <h3>What I’m best at</h3>
+        <div class="pill">Logos</div>
+        <div class="pill alt">Brand kits</div>
+        <div class="pill sky">YouTube / socials</div>
+        <div class="pill">Digital printables</div>
+        <div class="pill alt">Email signatures</div>
+        <div class="pill sky">Templates</div>
+        <p class="small">Based in the U.S. · Remote-friendly</p>
+      </div>
+    </div>
+
+    <section id="services" class="card">
+      <h2 style="margin:0 0 12px">Services</h2>
+      <div class="grid3">
+        <div class="service">
+          <h3>Logo + Visual Identity</h3>
+          <p>Primary logo, alternates, color palette, and basic usage guidance.</p>
+          <div class="tag">Best for: new brands</div>
+        </div>
+        <div class="service">
+          <h3>Content & Social Assets</h3>
+          <p>Thumbnails, banners, post templates, highlight covers, and brand cohesion.</p>
+          <div class="tag">Best for: creators</div>
+        </div>
+        <div class="service">
+          <h3>Digital Products</h3>
+          <p>Printables and templates designed to sell or support your business workflow.</p>
+          <div class="tag">Best for: Etsy + downloads</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="card">
+      <h2 style="margin:0 0 12px">Work Samples</h2>
+      <div class="portfolio">
+        <div class="ph">Drop in a logo mockup image here later</div>
+        <div class="ph">Drop in a brand kit / thumbnail set later</div>
+        <div class="ph">Drop in a printable/template preview later</div>
+        <div class="ph">Drop in your email signature screenshot later</div>
+      </div>
+      <p class="small">Tip: replace the “ph” blocks with images once you’re ready.</p>
+    </section>
+
+    <section id="about" class="card">
+      <h2 style="margin:0 0 10px">About</h2>
+      <p class="line">
+        Hi, I’m Alyce (“Allie”) Miele — I build clean, cozy, modern visuals with a little whimsy.
+        My style is bright, approachable, and polished so your brand feels professional *and* personal.
+      </p>
+      <p class="small">If you want, I can rewrite this section in your exact voice.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2 style="margin:0 0 12px">Contact</h2>
+      <div class="contactgrid">
+        <div>
+          <p class="line"><strong>Email:</strong> yourname@email.com</p>
+          <p class="line"><strong>Phone:</strong> (###) ###-####</p>
+          <p class="line"><strong>Location:</strong> Pittsburgh, PA (or “Remote”)</p>
+          <p class="small">Replace placeholders with your real details.</p>
+        </div>
+        <div>
+          <p class="line"><strong>Quick inquiry:</strong></p>
+          <p class="small">
+            Tell me: (1) what you’re making, (2) your vibe words, (3) your deadline, (4) links/inspo.
+          </p>
+          <a class="btn primary" href="mailto:yourname@email.com?subject=Miele%20Collective%20Inquiry">Email me</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Miele Collective · Imagined · Designed · Collected
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
